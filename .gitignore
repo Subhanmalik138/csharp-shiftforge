@@ -1,0 +1,22 @@
+# Build output
+bin/
+obj/
+out/
+
+# Test / coverage artefacts
+*.trx
+TestResults/
+coverage*.json
+coverage*.xml
+
+# Editor / OS artefacts
+.vs/
+.idea/
+*.user
+.DS_Store
+Thumbs.db
+
+# ShiftForge data (generated at runtime)
+problem.json
+schedule.json
+*.tmp
